@@ -1,0 +1,16 @@
+{
+  "source": "Gaoxin-Dayuan.blend",
+  "version": "5.2.1 LTS",
+  "camera": "10  片区总览 · 剑南大道",
+  "cameras": 22,
+  "packed_images": 75,
+  "external_images": [],
+  "meshes": 61,
+  "triangles": 904366,
+  "replaced_footprints": 74,
+  "tree_instances": 5571,
+  "day_dusk_sign_emission": [
+    0.10000000149011612,
+    3.25
+  ]
+}

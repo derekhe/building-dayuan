@@ -1,0 +1,491 @@
+{
+ "limestone": {
+  "color": "dbc9a9",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "limestone.png"
+ },
+ "travertine": {
+  "color": "d5cfbe",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "travertine.png"
+ },
+ "pale": {
+  "color": "e7e1d2",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "pale.png"
+ },
+ "terracotta": {
+  "color": "b6795d",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "terracotta.png"
+ },
+ "promenade": {
+  "color": "b9b5ab",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "promenade.png"
+ },
+ "roofgrit": {
+  "color": "929492",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "roofgrit.png"
+ },
+ "granite": {
+  "color": "797977",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "granite.png"
+ },
+ "sandpath": {
+  "color": "c1ac86",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "sandpath.png"
+ },
+ "meadow": {
+  "color": "70873f",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "meadow.png"
+ },
+ "groundcover": {
+  "color": "51703d",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "groundcover.png"
+ },
+ "bamboo": {
+  "color": "89724a",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "bamboo.png"
+ },
+ "running": {
+  "color": "b74c34",
+  "rough": 0.8,
+  "metal": 0,
+  "light": 0,
+  "day": 0,
+  "tex": "running.png"
+ },
+ "stoneblue": {
+  "color": "465865",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "shadowed": {
+  "color": "26373e",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "china": {
+  "color": "dfdacc",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "blades": {
+  "color": "f8f7ef",
+  "rough": 0.58,
+  "metal": 0.47,
+  "light": 0,
+  "day": 0
+ },
+ "alabaster": {
+  "color": "e6ddca",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "fins": {
+  "color": "848787",
+  "rough": 0.33,
+  "metal": 0.47,
+  "light": 0,
+  "day": 0
+ },
+ "palm": {
+  "color": "a68b69",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "gardenwall": {
+  "color": "ab9a7a",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "rosegold": {
+  "color": "b98e60",
+  "rough": 0.33,
+  "metal": 0.47,
+  "light": 0,
+  "day": 0
+ },
+ "redsign": {
+  "color": "c5212e",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "turquoise": {
+  "color": "247f7b",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "deepteal": {
+  "color": "154a48",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "moon": {
+  "color": "f0f1df",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "gravel": {
+  "color": "8a877b",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "silverleaf": {
+  "color": "779957",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "reed": {
+  "color": "938447",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "clay": {
+  "color": "be6540",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "vermilion": {
+  "color": "ee4016",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "iris": {
+  "color": "7372ac",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "wheat": {
+  "color": "af9555",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "ochreflower": {
+  "color": "dda459",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "shrub": {
+  "color": "435937",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "chine": {
+  "color": "753b27",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "petal": {
+  "color": "e8a1ac",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "saffron": {
+  "color": "e68944",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "heather": {
+  "color": "9d6882",
+  "rough": 0.58,
+  "metal": 0.04,
+  "light": 0,
+  "day": 0
+ },
+ "ocean": {
+  "color": "416279",
+  "rough": 0.16,
+  "metal": 0.57,
+  "light": 0,
+  "day": 0
+ },
+ "skylight": {
+  "color": "7496a5",
+  "rough": 0.19,
+  "metal": 0.43,
+  "light": 0,
+  "day": 0
+ },
+ "brownmirror": {
+  "color": "685a54",
+  "rough": 0.25,
+  "metal": 0.4,
+  "light": 0,
+  "day": 0
+ },
+ "waterglass": {
+  "color": "507564",
+  "rough": 0.183,
+  "metal": 0.225,
+  "light": 0,
+  "day": 0
+ },
+ "canal": {
+  "color": "355b54",
+  "rough": 0.27,
+  "metal": 0.23,
+  "light": 0,
+  "day": 0
+ },
+ "clearblue": {
+  "color": "8aafb2",
+  "rough": 0.235,
+  "metal": 0.35,
+  "light": 0,
+  "day": 0
+ },
+ "glacier": {
+  "color": "8ea7bc",
+  "rough": 0.194,
+  "metal": 0.43,
+  "light": 0,
+  "day": 0
+ },
+ "greyglass": {
+  "color": "40505a",
+  "rough": 0.23,
+  "metal": 0.48,
+  "light": 0,
+  "day": 0
+ },
+ "neonred": {
+  "color": "fb302c",
+  "rough": 0.29,
+  "metal": 0.22,
+  "light": 3.25,
+  "day": 0.1
+ },
+ "whitehot": {
+  "color": "fff3db",
+  "rough": 0.29,
+  "metal": 0.22,
+  "light": 3.7,
+  "day": 0.12
+ },
+ "jade": {
+  "color": "42d3a2",
+  "rough": 0.29,
+  "metal": 0.22,
+  "light": 3,
+  "day": 0.12
+ },
+ "ltgold": {
+  "color": "fce3a8",
+  "rough": 0.29,
+  "metal": 0.22,
+  "light": 2.8,
+  "day": 0.05
+ },
+ "pier": {
+  "color": "f9ac54",
+  "rough": 0.29,
+  "metal": 0.22,
+  "light": 1.85,
+  "day": 0.08
+ },
+ "glowbar": {
+  "color": "ffcc77",
+  "rough": 0.29,
+  "metal": 0.22,
+  "light": 4,
+  "day": 0.12
+ },
+ "lineblue": {
+  "color": "8ccceb",
+  "rough": 0.29,
+  "metal": 0.22,
+  "light": 1.7,
+  "day": 0.14
+ },
+ "storegold": {
+  "color": "f3b855",
+  "rough": 0.29,
+  "metal": 0.22,
+  "light": 1.36,
+  "day": 0.07
+ },
+ "dove": {
+  "color": "d3333a",
+  "rough": 0.42,
+  "metal": 0.16,
+  "light": 1.53,
+  "day": 0.12,
+  "tex": "dove.png"
+ },
+ "iyquality": {
+  "color": "ede5d2",
+  "rough": 0.46,
+  "metal": 0.09,
+  "light": 1.24,
+  "day": 0.03,
+  "tex": "iyquality.png"
+ },
+ "butterfly": {
+  "color": "dbd4c2",
+  "rough": 0.42,
+  "metal": 0.12,
+  "light": 1.56,
+  "day": 0.11,
+  "tex": "butterfly.png"
+ },
+ "plaza": {
+  "color": "134744",
+  "rough": 0.42,
+  "metal": 0.12,
+  "light": 1.56,
+  "day": 0.11,
+  "tex": "plaza.png"
+ },
+ "music": {
+  "color": "302941",
+  "rough": 0.42,
+  "metal": 0.12,
+  "light": 1.56,
+  "day": 0.11,
+  "tex": "music.png"
+ },
+ "artwall": {
+  "color": "1d3a55",
+  "rough": 0.42,
+  "metal": 0.12,
+  "light": 1.56,
+  "day": 0.11,
+  "tex": "artwall.png"
+ },
+ "festival": {
+  "color": "ae3e28",
+  "rough": 0.42,
+  "metal": 0.12,
+  "light": 1.56,
+  "day": 0.11,
+  "tex": "festival.png"
+ },
+ "saiho": {
+  "color": "6d1421",
+  "rough": 0.273,
+  "metal": 0.17,
+  "light": 2.65,
+  "day": 0.31,
+  "tex": "saiho.png"
+ },
+ "graphic": {
+  "color": "ded8c3",
+  "rough": 0.46,
+  "metal": 0.12,
+  "light": 0.95,
+  "day": 0.036,
+  "tex": "graphic.png"
+ },
+ "langpane": {
+  "color": "45545e",
+  "rough": 0.206,
+  "metal": 0.57,
+  "light": 1.46,
+  "day": 0.006,
+  "tex": "langpane.png",
+  "emit": "langpane-lit.png"
+ },
+ "refglass": {
+  "color": "3c6073",
+  "rough": 0.206,
+  "metal": 0.57,
+  "light": 0.48,
+  "day": 0.006,
+  "tex": "refglass.png",
+  "emit": "refglass-lit.png"
+ },
+ "storefront": {
+  "color": "5b777d",
+  "rough": 0.206,
+  "metal": 0.57,
+  "light": 0.64,
+  "day": 0.006,
+  "tex": "storefront.png",
+  "emit": "storefront-lit.png"
+ }
+}

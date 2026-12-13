@@ -1,0 +1,2804 @@
+{
+ "lon": 104.04699999999998,
+ "lat": 30.55150000000001,
+ "offset": [
+  0,
+  0
+ ],
+ "replace": [
+  483995181,
+  483995184,
+  483995188,
+  483995255,
+  483995256,
+  483995257,
+  483995258,
+  483995259,
+  483995261,
+  483995262,
+  483995263,
+  483995264,
+  483995265,
+  483995267,
+  667611167,
+  778946003,
+  1350838216,
+  1350838246,
+  1350838247,
+  1350838248,
+  1350838249,
+  1350838250,
+  1350838251,
+  1350838252,
+  1350838253,
+  1350838254,
+  1350838255,
+  1350838256,
+  1350838257,
+  1350838258,
+  1350838259,
+  1350939746,
+  1350939747,
+  1350939748,
+  1351215597,
+  1351215598,
+  1351215602,
+  1351215603,
+  1351215605,
+  1351215606,
+  1351215607,
+  1351215608,
+  1351215611,
+  1351215617,
+  1351215618,
+  1351215619,
+  1351215620,
+  1351215621,
+  1351215622,
+  1351215623,
+  1351215624,
+  1351215625,
+  1351215626,
+  1351215627,
+  1351215628,
+  1351215629,
+  1351215630,
+  1351215631,
+  1351215632,
+  1351215633,
+  1351215634,
+  1351215635,
+  1351215636,
+  1351215637,
+  1351215638,
+  1351215639,
+  1351215640,
+  1351215641,
+  1351215642,
+  1351215643,
+  1351215644,
+  1351215645,
+  1351215646,
+  1351215647
+ ],
+ "items": [
+  {
+   "file": "lz_000.npz",
+   "name": "熙华府 · 天府二街 1",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838250
+   ],
+   "notes": "32 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "sill",
+    "smoke",
+    "blades",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "shadowed",
+    "palm",
+    "limestone",
+    "roofgrit",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 14532,
+   "verts": 10353,
+   "bounds": [
+    [
+     -843.0289916992188,
+     271.87921142578125,
+     0.1599999964237213
+    ],
+    [
+     -808.3911743164062,
+     307.2403869628906,
+     105.07499694824219
+    ]
+   ]
+  },
+  {
+   "file": "lz_001.npz",
+   "name": "熙华府 · 天府二街 2",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838249
+   ],
+   "notes": "32 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "sill",
+    "smoke",
+    "blades",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "shadowed",
+    "palm",
+    "limestone",
+    "roofgrit",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 14532,
+   "verts": 10353,
+   "bounds": [
+    [
+     -786.030029296875,
+     268.8601989746094,
+     0.1599999964237213
+    ],
+    [
+     -751.3914184570312,
+     304.20989990234375,
+     105.07499694824219
+    ]
+   ]
+  },
+  {
+   "file": "lz_002.npz",
+   "name": "熙华府 · 天府二街 3",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838247
+   ],
+   "notes": "31 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "sill",
+    "smoke",
+    "blades",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "shadowed",
+    "palm",
+    "limestone",
+    "roofgrit",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 14156,
+   "verts": 10081,
+   "bounds": [
+    [
+     -735.719970703125,
+     269.9302062988281,
+     0.1599999964237213
+    ],
+    [
+     -701.0706176757812,
+     305.2912902832031,
+     102.04000091552734
+    ]
+   ]
+  },
+  {
+   "file": "lz_003.npz",
+   "name": "熙华府 · 天府二街 4",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838248
+   ],
+   "notes": "30 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "sill",
+    "smoke",
+    "blades",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "shadowed",
+    "palm",
+    "limestone",
+    "roofgrit",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 13780,
+   "verts": 9809,
+   "bounds": [
+    [
+     -685.7890014648438,
+     270.4794921875,
+     0.1599999964237213
+    ],
+    [
+     -651.150390625,
+     305.8304138183594,
+     99.00499725341797
+    ]
+   ]
+  },
+  {
+   "file": "lz_004.npz",
+   "name": "熙华府 · 天府二街 5",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838251
+   ],
+   "notes": "32 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "limestone",
+    "shadowed",
+    "palm",
+    "sill",
+    "smoke",
+    "blades",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "brass",
+    "roofgrit",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 13271,
+   "verts": 9387,
+   "bounds": [
+    [
+     -637.8251953125,
+     270.8434143066406,
+     0.1599999964237213
+    ],
+    [
+     -602.3438110351562,
+     305.2961120605469,
+     105.07499694824219
+    ]
+   ]
+  },
+  {
+   "file": "lz_005.npz",
+   "name": "熙华府 · 富华北路 1",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838254
+   ],
+   "notes": "33 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "blades",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "limestone",
+    "palm",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 15228,
+   "verts": 10670,
+   "bounds": [
+    [
+     -847.261474609375,
+     310.4768981933594,
+     0.1599999964237213
+    ],
+    [
+     -808.8682861328125,
+     348.55279541015625,
+     108.11000061035156
+    ]
+   ]
+  },
+  {
+   "file": "lz_006.npz",
+   "name": "熙华府 · 富华北路 2",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838253
+   ],
+   "notes": "32 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "blades",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "limestone",
+    "palm",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 14808,
+   "verts": 10374,
+   "bounds": [
+    [
+     -839.5712890625,
+     348.1160888671875,
+     0.1599999964237213
+    ],
+    [
+     -801.1784057617188,
+     386.214599609375,
+     105.07499694824219
+    ]
+   ]
+  },
+  {
+   "file": "lz_007.npz",
+   "name": "熙华府 · 富华北路 3",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838252
+   ],
+   "notes": "30 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "blades",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "limestone",
+    "palm",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 14016,
+   "verts": 9814,
+   "bounds": [
+    [
+     -823.2816162109375,
+     406.8963928222656,
+     0.1599999964237213
+    ],
+    [
+     -784.8779907226562,
+     444.9833984375,
+     99.00499725341797
+    ]
+   ]
+  },
+  {
+   "file": "lz_008.npz",
+   "name": "熙华府 · 花园内侧",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838246
+   ],
+   "notes": "19 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "sill",
+    "smoke",
+    "blades",
+    "greyglass",
+    "alum",
+    "ivory",
+    "ltgold",
+    "limestone",
+    "palm",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 8746,
+   "verts": 6122,
+   "bounds": [
+    [
+     -749.2615966796875,
+     349.026611328125,
+     0.1599999964237213
+    ],
+    [
+     -718.83837890625,
+     379.0834045410156,
+     65.62000274658203
+    ]
+   ]
+  },
+  {
+   "file": "lz_009.npz",
+   "name": "熙华府 · 北区 255A",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838255
+   ],
+   "notes": "31 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "travertine",
+    "langpane",
+    "blades",
+    "china",
+    "fins",
+    "plaster",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "ivory",
+    "limestone",
+    "ltgold",
+    "palm",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 4669,
+   "verts": 3196,
+   "bounds": [
+    [
+     -817.8820190429688,
+     445.7484130859375,
+     0.1599999964237213
+    ],
+    [
+     -785.75,
+     473.2618103027344,
+     102.04000091552734
+    ]
+   ]
+  },
+  {
+   "file": "lz_010.npz",
+   "name": "熙华府 · 北区 255B",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838255
+   ],
+   "notes": "30 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "china",
+    "blades",
+    "ivory",
+    "limestone",
+    "ltgold",
+    "palm",
+    "fins",
+    "plaster",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 8094,
+   "verts": 5554,
+   "bounds": [
+    [
+     -788.25,
+     459.1820983886719,
+     0.1599999964237213
+    ],
+    [
+     -744.7482299804688,
+     473.53271484375,
+     99.00499725341797
+    ]
+   ]
+  },
+  {
+   "file": "lz_011.npz",
+   "name": "熙华府 · 北区 256A",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838256
+   ],
+   "notes": "31 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "travertine",
+    "langpane",
+    "china",
+    "fins",
+    "plaster",
+    "blades",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "ivory",
+    "limestone",
+    "ltgold",
+    "palm",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 7172,
+   "verts": 4942,
+   "bounds": [
+    [
+     -736.6497802734375,
+     389.82861328125,
+     0.1599999964237213
+    ],
+    [
+     -700.7492065429688,
+     422.25,
+     102.04000091552734
+    ]
+   ]
+  },
+  {
+   "file": "lz_012.npz",
+   "name": "熙华府 · 北区 256B",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838256
+   ],
+   "notes": "29 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "china",
+    "blades",
+    "ivory",
+    "limestone",
+    "ltgold",
+    "palm",
+    "fins",
+    "plaster",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 9369,
+   "verts": 6466,
+   "bounds": [
+    [
+     -735.639892578125,
+     419.75,
+     0.1599999964237213
+    ],
+    [
+     -702.4384765625,
+     460.93121337890625,
+     95.97000122070312
+    ]
+   ]
+  },
+  {
+   "file": "lz_013.npz",
+   "name": "熙华府 · 北区 258A",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838258
+   ],
+   "notes": "27 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "china",
+    "fins",
+    "plaster",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "blades",
+    "ivory",
+    "limestone",
+    "ltgold",
+    "palm",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 6908,
+   "verts": 4814,
+   "bounds": [
+    [
+     -699.2517700195312,
+     365.5364990234375,
+     0.1599999964237213
+    ],
+    [
+     -671.75,
+     392.5224914550781,
+     89.9000015258789
+    ]
+   ]
+  },
+  {
+   "file": "lz_014.npz",
+   "name": "熙华府 · 北区 258B",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838258
+   ],
+   "notes": "26 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "china",
+    "blades",
+    "ivory",
+    "limestone",
+    "ltgold",
+    "palm",
+    "fins",
+    "plaster",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 7910,
+   "verts": 5410,
+   "bounds": [
+    [
+     -674.25,
+     378.4873046875,
+     0.1599999964237213
+    ],
+    [
+     -626.734375,
+     393.2062072753906,
+     86.86499786376953
+    ]
+   ]
+  },
+  {
+   "file": "lz_015.npz",
+   "name": "熙华府 · 北区 259A",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838259
+   ],
+   "notes": "27 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "china",
+    "blades",
+    "ivory",
+    "limestone",
+    "ltgold",
+    "palm",
+    "fins",
+    "plaster",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 11453,
+   "verts": 7912,
+   "bounds": [
+    [
+     -681.9522094726562,
+     412.83740234375,
+     0.1599999964237213
+    ],
+    [
+     -650.2349853515625,
+     475.05841064453125,
+     89.9000015258789
+    ]
+   ]
+  },
+  {
+   "file": "lz_016.npz",
+   "name": "熙华府 · 北区 259B",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838259
+   ],
+   "notes": "28 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "lobby",
+    "granite",
+    "promenade",
+    "alabaster",
+    "stoneblue",
+    "glowbar",
+    "frame",
+    "langpane",
+    "travertine",
+    "sill",
+    "smoke",
+    "greyglass",
+    "alum",
+    "china",
+    "blades",
+    "ivory",
+    "limestone",
+    "ltgold",
+    "palm",
+    "roofgrit",
+    "plaster",
+    "shadowed",
+    "fins",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 11327,
+   "verts": 7842,
+   "bounds": [
+    [
+     -653.7650146484375,
+     450.0036926269531,
+     0.1599999964237213
+    ],
+    [
+     -607.052001953125,
+     475.0856018066406,
+     92.93499755859375
+    ]
+   ]
+  },
+  {
+   "file": "lz_017.npz",
+   "name": "熙华府 · 荣华北路商业与公寓",
+   "group": "01  朗诗熙华府  |  楼栋",
+   "osm": [
+    1350838257
+   ],
+   "notes": "25 storeys modelled, local floor count inferred from project range. Not a surveyed floor count.",
+   "materials": [
+    "retail",
+    "highglass",
+    "alum",
+    "led",
+    "stoneblue",
+    "frame",
+    "refglass",
+    "travertine",
+    "sill",
+    "smoke",
+    "alabaster",
+    "china",
+    "blades",
+    "ivory",
+    "ltgold",
+    "fins",
+    "plaster",
+    "roofgrit",
+    "shadowed",
+    "cool",
+    "metal",
+    "taillight"
+   ],
+   "tri": 6330,
+   "verts": 4216,
+   "bounds": [
+    [
+     -621.0820922851562,
+     399.3970947265625,
+     0.17000000178813934
+    ],
+    [
+     -570.7252197265625,
+     476.412109375,
+     96.9000015258789
+    ]
+   ]
+  },
+  {
+   "file": "lz_018.npz",
+   "name": "林下花园 · 水庭与休憩廊",
+   "group": "02  朗诗熙华府  |  庭院与架空层",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "meadow",
+    "walk",
+    "granite",
+    "travertine",
+    "waterglass",
+    "limestone",
+    "bamboo",
+    "ltgold",
+    "promenade",
+    "rail",
+    "bronze",
+    "bush",
+    "juniper",
+    "fern",
+    "paving",
+    "glaze",
+    "shadowed",
+    "roofgrit",
+    "alabaster",
+    "glowbar",
+    "frame",
+    "whitehot",
+    "brass",
+    "halo"
+   ],
+   "tri": 21141,
+   "verts": 14649,
+   "bounds": [
+    [
+     -865.5263061523438,
+     256.510498046875,
+     -0.6299999952316284
+    ],
+    [
+     -552.1235961914062,
+     488.0769958496094,
+     6.0
+    ]
+   ]
+  },
+  {
+   "file": "lz_019.npz",
+   "name": "高新店 · 浅米石材与红蓝屋顶灯箱",
+   "group": "04  伊藤洋华堂  |  高新店",
+   "osm": [
+    483995188
+   ],
+   "notes": "Ito Yokado Gaoxin • four above-grade retail floors, ground and basement distinction. Roof approximated.",
+   "materials": [
+    "limestone",
+    "roofgrit",
+    "retail",
+    "pale",
+    "taupe",
+    "ltgold",
+    "highglass",
+    "bronze",
+    "smoke",
+    "butterfly",
+    "alum",
+    "graphic",
+    "lobby",
+    "inox",
+    "ocean",
+    "brass",
+    "metal",
+    "greyglass",
+    "shadowed",
+    "rosegold",
+    "glowbar",
+    "glass",
+    "slate",
+    "fins",
+    "stoneblue",
+    "storefront",
+    "travertine",
+    "stone",
+    "iyquality",
+    "neonred",
+    "redsign",
+    "curtain",
+    "ivory",
+    "dove",
+    "frame"
+   ],
+   "tri": 8189,
+   "verts": 5578,
+   "bounds": [
+    [
+     -566.6838989257812,
+     98.89790344238281,
+     0.03999999910593033
+    ],
+    [
+     -463.5321960449219,
+     209.2886962890625,
+     39.400001525878906
+    ]
+   ]
+  },
+  {
+   "file": "lz_020.npz",
+   "name": "高新店 · 屋面机电、风井和采光带",
+   "group": "04  伊藤洋华堂  |  高新店",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "paving",
+    "ocean",
+    "sill",
+    "alum",
+    "skylight",
+    "glacier",
+    "metal",
+    "stone",
+    "roofgrit",
+    "plaster",
+    "ivory",
+    "shadowed",
+    "fins",
+    "cool",
+    "frame",
+    "smoke",
+    "stoneblue"
+   ],
+   "tri": 10904,
+   "verts": 6760,
+   "bounds": [
+    [
+     -552.4409790039062,
+     105.25900268554688,
+     25.540000915527344
+    ],
+    [
+     -467.0,
+     195.5,
+     34.189998626708984
+    ]
+   ]
+  },
+  {
+   "file": "lz_021.npz",
+   "name": "世豪广场 · 五层商场与双弧玻璃中庭",
+   "group": "03  世豪广场  |  商场与写字楼",
+   "osm": [
+    483995184
+   ],
+   "notes": "Five retail storeys above grade; facade and roof from published views and footprint",
+   "materials": [
+    "limestone",
+    "roofgrit",
+    "retail",
+    "pale",
+    "fins",
+    "ltgold",
+    "highglass",
+    "shadowed",
+    "led",
+    "curtain",
+    "smoke",
+    "music",
+    "alum",
+    "butterfly",
+    "plaza",
+    "greyglass",
+    "rosegold",
+    "glowbar",
+    "metal",
+    "glass",
+    "storefront",
+    "stone",
+    "graphic",
+    "festival",
+    "artwall",
+    "redsign",
+    "whitehot",
+    "brass",
+    "travertine",
+    "neonred",
+    "lobby",
+    "inox",
+    "ocean",
+    "ivory",
+    "sill",
+    "stoneblue",
+    "saiho",
+    "glacier",
+    "lineblue",
+    "skylight",
+    "terracotta",
+    "grass",
+    "bronze",
+    "chestnut",
+    "cream",
+    "rail",
+    "halo",
+    "frame",
+    "sunshade",
+    "alabaster"
+   ],
+   "tri": 47086,
+   "verts": 32397,
+   "bounds": [
+    [
+     -470.2699890136719,
+     23.158199310302734,
+     0.029999999329447746
+    ],
+    [
+     -340.5498046875,
+     186.5128936767578,
+     36.08000183105469
+    ]
+   ]
+  },
+  {
+   "file": "lz_022.npz",
+   "name": "世豪广场 · 玻璃穹顶与屋顶花园",
+   "group": "03  世豪广场  |  商场与写字楼",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "sill",
+    "ivory",
+    "promenade",
+    "ocean",
+    "alum",
+    "skylight",
+    "glacier",
+    "metal",
+    "china",
+    "clearblue",
+    "stone",
+    "roofgrit",
+    "plaster",
+    "shadowed",
+    "fins",
+    "cool",
+    "frame",
+    "smoke"
+   ],
+   "tri": 18776,
+   "verts": 11739,
+   "bounds": [
+    [
+     -458.3966064453125,
+     29.53820037841797,
+     29.059999465942383
+    ],
+    [
+     -349.41680908203125,
+     181.82879638671875,
+     36.790000915527344
+    ]
+   ]
+  },
+  {
+   "file": "lz_023.npz",
+   "name": "世豪广场 · 蓝玻写字楼",
+   "group": "03  世豪广场  |  商场与写字楼",
+   "osm": [
+    483995181
+   ],
+   "notes": "Red roof wordmark and vertical glazing from the south-east street photograph; height indicative",
+   "materials": [
+    "ocean",
+    "roofgrit",
+    "refglass",
+    "lobby",
+    "stoneblue",
+    "skylight",
+    "alum",
+    "lineblue",
+    "greyglass",
+    "neonred",
+    "brass",
+    "shadowed",
+    "rosegold",
+    "glowbar",
+    "metal",
+    "glass",
+    "inox",
+    "frame",
+    "ivory",
+    "stone",
+    "plaster",
+    "fins",
+    "sill",
+    "cool",
+    "smoke",
+    "taillight",
+    "curtain"
+   ],
+   "tri": 7900,
+   "verts": 5244,
+   "bounds": [
+    [
+     -409.5194091796875,
+     -20.819299697875977,
+     0.09000000357627869
+    ],
+    [
+     -347.86981201171875,
+     32.165000915527344,
+     108.9800033569336
+    ]
+   ]
+  },
+  {
+   "file": "lz_024.npz",
+   "name": "商业广场 · 入口铺地、灯阵与街树",
+   "group": "05  商圈  |  外街、广场与连廊",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "promenade",
+    "stone",
+    "granite",
+    "alum",
+    "whitehot",
+    "garden",
+    "plaster",
+    "rail",
+    "halo",
+    "frame",
+    "bamboo",
+    "stoneblue",
+    "waterglass",
+    "ivory",
+    "aqua",
+    "brass",
+    "plaza",
+    "shadowed",
+    "dove",
+    "glowbar"
+   ],
+   "tri": 13887,
+   "verts": 9271,
+   "bounds": [
+    [
+     -565.0,
+     -30.0,
+     0.14499999582767487
+    ],
+    [
+     -326.0,
+     231.0,
+     7.534999847412109
+    ]
+   ]
+  },
+  {
+   "file": "lz_025.npz",
+   "name": "商场外街 · 座椅、花池与遮阳伞",
+   "group": "05  商圈  |  外街、广场与连廊",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "stone",
+    "garden",
+    "bamboo",
+    "ltgold",
+    "fern",
+    "rail",
+    "halo",
+    "frame",
+    "bronze",
+    "chestnut",
+    "red",
+    "cream",
+    "ochre",
+    "slate",
+    "shadowed",
+    "pale",
+    "retail",
+    "storefront"
+   ],
+   "tri": 3708,
+   "verts": 2304,
+   "bounds": [
+    [
+     -556.9749755859375,
+     167.72999572753906,
+     0.15000000596046448
+    ],
+    [
+     -335.0249938964844,
+     226.14720153808594,
+     4.21999979019165
+    ]
+   ]
+  },
+  {
+   "file": "lz_026.npz",
+   "name": "如意桥 · 主跨与旋转格栅",
+   "group": "08  公园绿道  |  如意桥与南桥",
+   "osm": [],
+   "notes": "OSM 842351257 and design project dimensions; three above-ground cycle paths",
+   "materials": [
+    "running",
+    "plaster",
+    "blades",
+    "china",
+    "alum",
+    "glowbar",
+    "rail",
+    "stone",
+    "vermilion",
+    "pier",
+    "promenade",
+    "alabaster"
+   ],
+   "tri": 80601,
+   "verts": 52607,
+   "bounds": [
+    [
+     -109.43009948730469,
+     128.64059448242188,
+     -0.44999998807907104
+    ],
+    [
+     -60.28810119628906,
+     360.13079833984375,
+     11.796299934387207
+    ]
+   ]
+  },
+  {
+   "file": "lz_027.npz",
+   "name": "天府三街 · 红蓝绿道与回旋坡道",
+   "group": "08  公园绿道  |  如意桥与南桥",
+   "osm": [],
+   "notes": "OSM 1318079380-82. Secondary bridge profile and marking from aerial observation.",
+   "materials": [
+    "clay",
+    "plaster",
+    "blades",
+    "china",
+    "alum",
+    "rail",
+    "stone",
+    "vermilion",
+    "lineblue",
+    "cove",
+    "stoneblue",
+    "running"
+   ],
+   "tri": 54979,
+   "verts": 36370,
+   "bounds": [
+    [
+     -100.15039825439453,
+     -414.7196960449219,
+     -0.44999998807907104
+    ],
+    [
+     -43.4370002746582,
+     -147.26629638671875,
+     7.919000148773193
+    ]
+   ]
+  },
+  {
+   "file": "lz_028.npz",
+   "name": "湖上弧桥 · 湿地步桥与木栈道",
+   "group": "06  大源中央公园  |  湖岸与栈桥",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "deck",
+    "plaster",
+    "blades",
+    "bamboo",
+    "alum",
+    "rail",
+    "stone",
+    "pier"
+   ],
+   "tri": 19400,
+   "verts": 12225,
+   "bounds": [
+    [
+     -96.86930084228516,
+     -183.0364990234375,
+     -0.44999998807907104
+    ],
+    [
+     264.773193359375,
+     136.38999938964844,
+     3.494999885559082
+    ]
+   ]
+  },
+  {
+   "file": "lz_029.npz",
+   "name": "艾家沟和肖家河 · 驳岸与绿道",
+   "group": "06  大源中央公园  |  湖岸与栈桥",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "canal",
+    "slate",
+    "stone",
+    "reed",
+    "moss",
+    "fern",
+    "green"
+   ],
+   "tri": 5639,
+   "verts": 4019,
+   "bounds": [
+    [
+     -91.99949645996094,
+     -271.0343933105469,
+     -0.39969998598098755
+    ],
+    [
+     320.9100036621094,
+     354.0328063964844,
+     1.419700026512146
+    ]
+   ]
+  },
+  {
+   "file": "lz_030.npz",
+   "name": "大源湖 · 水面、湿地与石滩",
+   "group": "06  大源中央公园  |  湖岸与栈桥",
+   "osm": [],
+   "notes": "OSM 337846639. Shore detail generated from the mapped perimeter.",
+   "materials": [
+    "waterglass",
+    "shadowed",
+    "gravel",
+    "groundcover",
+    "granite",
+    "reed",
+    "wheat",
+    "moss",
+    "fern",
+    "green",
+    "rock",
+    "stone",
+    "slate",
+    "silverleaf"
+   ],
+   "tri": 30978,
+   "verts": 23990,
+   "bounds": [
+    [
+     -21.789199829101562,
+     -135.69110107421875,
+     -0.48919999599456787
+    ],
+    [
+     160.81640625,
+     162.8336944580078,
+     2.0179998874664307
+    ]
+   ]
+  },
+  {
+   "file": "lz_031.npz",
+   "name": "湖心半环木台 · 双向栈桥与彩色雕塑",
+   "group": "06  大源中央公园  |  湖岸与栈桥",
+   "osm": [],
+   "notes": "Aligned to OSM 667611134-136. Sculpture and deck are an aerial interpretation.",
+   "materials": [
+    "bronze",
+    "bamboo",
+    "pier",
+    "chestnut",
+    "ochre",
+    "deck",
+    "frame",
+    "slate",
+    "halo",
+    "stoneblue",
+    "rosegold",
+    "vermilion",
+    "saffron",
+    "ltgold",
+    "lineblue",
+    "redsign",
+    "jade",
+    "rail",
+    "pale",
+    "granite",
+    "travertine",
+    "garden"
+   ],
+   "tri": 20307,
+   "verts": 12461,
+   "bounds": [
+    [
+     -31.226900100708008,
+     -93.30960083007812,
+     -0.6899999976158142
+    ],
+    [
+     121.28079986572266,
+     78.1404037475586,
+     10.42020034790039
+    ]
+   ]
+  },
+  {
+   "file": "lz_032.npz",
+   "name": "湖岸生活街 · 前场与小院",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "groundcover",
+    "paving"
+   ],
+   "tri": 46,
+   "verts": 50,
+   "bounds": [
+    [
+     1.0,
+     -238.10000610351562,
+     0.1889999955892563
+    ],
+    [
+     239.88580322265625,
+     -142.33399963378906,
+     0.24300000071525574
+    ]
+   ]
+  },
+  {
+   "file": "lz_033.npz",
+   "name": "湖畔书屋 01",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995255
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "promenade",
+    "storefront",
+    "roofgrit",
+    "plaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "skylight",
+    "china",
+    "alum",
+    "chestnut",
+    "ochre"
+   ],
+   "tri": 726,
+   "verts": 490,
+   "bounds": [
+    [
+     97.50489807128906,
+     148.03460693359375,
+     0.11999999731779099
+    ],
+    [
+     124.48539733886719,
+     167.94529724121094,
+     8.630000114440918
+    ]
+   ]
+  },
+  {
+   "file": "lz_034.npz",
+   "name": "湖畔书屋 02",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995256
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "paving",
+    "storefront",
+    "roofgrit",
+    "alabaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "skylight",
+    "china",
+    "alum"
+   ],
+   "tri": 870,
+   "verts": 584,
+   "bounds": [
+    [
+     122.89469909667969,
+     126.79460144042969,
+     0.11999999731779099
+    ],
+    [
+     144.67529296875,
+     162.59530639648438,
+     10.829999923706055
+    ]
+   ]
+  },
+  {
+   "file": "lz_035.npz",
+   "name": "湖畔书屋 03",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995257
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "promenade",
+    "storefront",
+    "roofgrit",
+    "plaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "skylight",
+    "china",
+    "alum",
+    "chestnut",
+    "cream"
+   ],
+   "tri": 930,
+   "verts": 626,
+   "bounds": [
+    [
+     103.35420227050781,
+     108.4541015625,
+     0.11999999731779099
+    ],
+    [
+     129.63580322265625,
+     146.1759033203125,
+     10.390000343322754
+    ]
+   ]
+  },
+  {
+   "file": "lz_036.npz",
+   "name": "天府三街 · 低层街区 04",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995258
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "paving",
+    "storefront",
+    "roofgrit",
+    "alabaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "sill",
+    "cool",
+    "frame",
+    "alum",
+    "smoke",
+    "metal"
+   ],
+   "tri": 1138,
+   "verts": 738,
+   "bounds": [
+    [
+     77.38020324707031,
+     -193.9197998046875,
+     0.11999999731779099
+    ],
+    [
+     93.98979949951172,
+     -164.1302032470703,
+     9.90999984741211
+    ]
+   ]
+  },
+  {
+   "file": "lz_037.npz",
+   "name": "天府三街 · 低层街区 05",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995259
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "promenade",
+    "storefront",
+    "roofgrit",
+    "plaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "china",
+    "pale",
+    "alabaster",
+    "sill",
+    "chestnut",
+    "sunshade",
+    "red"
+   ],
+   "tri": 1440,
+   "verts": 974,
+   "bounds": [
+    [
+     36.480201721191406,
+     -173.48980712890625,
+     0.11999999731779099
+    ],
+    [
+     65.62979888916016,
+     -155.02999877929688,
+     10.100000381469727
+    ]
+   ]
+  },
+  {
+   "file": "lz_038.npz",
+   "name": "天府三街 · 低层街区 06",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995261
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "paving",
+    "storefront",
+    "roofgrit",
+    "chestnut",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "china",
+    "pale",
+    "alabaster",
+    "sill"
+   ],
+   "tri": 1216,
+   "verts": 824,
+   "bounds": [
+    [
+     135.07020568847656,
+     -197.2198028564453,
+     0.11999999731779099
+    ],
+    [
+     163.7097930908203,
+     -181.47019958496094,
+     8.630000114440918
+    ]
+   ]
+  },
+  {
+   "file": "lz_039.npz",
+   "name": "天府三街 · 低层街区 07",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995262
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "promenade",
+    "storefront",
+    "roofgrit",
+    "plaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "china",
+    "pale",
+    "alabaster",
+    "sill",
+    "chestnut",
+    "red",
+    "ochre"
+   ],
+   "tri": 1332,
+   "verts": 902,
+   "bounds": [
+    [
+     135.5802001953125,
+     -184.13980102539062,
+     0.11999999731779099
+    ],
+    [
+     162.40980529785156,
+     -166.5,
+     10.59000015258789
+    ]
+   ]
+  },
+  {
+   "file": "lz_040.npz",
+   "name": "天府三街 · 低层街区 08",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995263
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "paving",
+    "storefront",
+    "roofgrit",
+    "chestnut",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "china",
+    "pale",
+    "alabaster",
+    "sill"
+   ],
+   "tri": 1180,
+   "verts": 800,
+   "bounds": [
+    [
+     94.40019989013672,
+     -183.40980529785156,
+     0.11999999731779099
+    ],
+    [
+     121.23979949951172,
+     -166.92019653320312,
+     11.210000038146973
+    ]
+   ]
+  },
+  {
+   "file": "lz_041.npz",
+   "name": "天府三街 · 低层街区 09",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995264
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "promenade",
+    "storefront",
+    "roofgrit",
+    "plaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "china",
+    "pale",
+    "alabaster",
+    "sill",
+    "chestnut",
+    "sunshade",
+    "cream"
+   ],
+   "tri": 1368,
+   "verts": 926,
+   "bounds": [
+    [
+     93.64019775390625,
+     -196.98980712890625,
+     0.11999999731779099
+    ],
+    [
+     121.24980163574219,
+     -181.1199951171875,
+     9.90999984741211
+    ]
+   ]
+  },
+  {
+   "file": "lz_042.npz",
+   "name": "天府三街 · 低层街区 10",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995265
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "paving",
+    "storefront",
+    "roofgrit",
+    "alabaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "china",
+    "pale",
+    "sill"
+   ],
+   "tri": 1312,
+   "verts": 888,
+   "bounds": [
+    [
+     48.0802001953125,
+     -196.2998046875,
+     0.11999999731779099
+    ],
+    [
+     78.92980194091797,
+     -180.56019592285156,
+     10.3100004196167
+    ]
+   ]
+  },
+  {
+   "file": "lz_043.npz",
+   "name": "天府三街 · 低层街区 11",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    483995267
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "promenade",
+    "storefront",
+    "roofgrit",
+    "chestnut",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "skylight",
+    "china",
+    "alum",
+    "sill",
+    "cool",
+    "frame",
+    "smoke",
+    "metal",
+    "rail",
+    "cream",
+    "sunshade"
+   ],
+   "tri": 3146,
+   "verts": 2034,
+   "bounds": [
+    [
+     5.670199871063232,
+     -201.73980712890625,
+     0.11999999731779099
+    ],
+    [
+     39.359798431396484,
+     -157.13999938964844,
+     15.449999809265137
+    ]
+   ]
+  },
+  {
+   "file": "lz_044.npz",
+   "name": "天府三街 · 低层街区 12",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    1350939748
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "paving",
+    "storefront",
+    "roofgrit",
+    "alabaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze",
+    "skylight",
+    "china",
+    "alum",
+    "pale",
+    "blades",
+    "sill",
+    "cool",
+    "frame",
+    "smoke",
+    "metal"
+   ],
+   "tri": 1946,
+   "verts": 1274,
+   "bounds": [
+    [
+     159.73089599609375,
+     -215.88909912109375,
+     0.11999999731779099
+    ],
+    [
+     200.8791046142578,
+     -157.47079467773438,
+     13.680000305175781
+    ]
+   ]
+  },
+  {
+   "file": "lz_045.npz",
+   "name": "园林小筑 13",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [
+    667611167
+   ],
+   "notes": "Mapped footprint. Approximate low-rise profile from park aerials.",
+   "materials": [
+    "promenade",
+    "storefront",
+    "roofgrit",
+    "plaster",
+    "ivory",
+    "bamboo",
+    "ltgold",
+    "bronze"
+   ],
+   "tri": 382,
+   "verts": 260,
+   "bounds": [
+    [
+     -167.33970642089844,
+     -5.479700088500977,
+     0.11999999731779099
+    ],
+    [
+     -153.24029541015625,
+     8.459699630737305,
+     5.239999771118164
+    ]
+   ]
+  },
+  {
+   "file": "lz_046.npz",
+   "name": "REGULAR 源野 · 下沉庭院与天窗",
+   "group": "07  大源中央公园  |  源野与配套",
+   "osm": [],
+   "notes": "Three exterior court studies at the NW side. Openings and stair geometry indicative, no interior layout.",
+   "materials": [
+    "travertine",
+    "retail",
+    "palm",
+    "frame",
+    "ltgold",
+    "stone",
+    "ivory",
+    "balcony",
+    "bronze",
+    "gardenwall",
+    "storefront",
+    "cedar",
+    "halo",
+    "whitehot",
+    "brass",
+    "pale",
+    "cocoa",
+    "groundcover",
+    "chestnut",
+    "ochre",
+    "red",
+    "deck",
+    "rail",
+    "sunshade",
+    "cream",
+    "meadow",
+    "skylight",
+    "alum",
+    "white",
+    "shadowed",
+    "limestone"
+   ],
+   "tri": 15347,
+   "verts": 10169,
+   "bounds": [
+    [
+     -266.0,
+     107.0,
+     -4.440000057220459
+    ],
+    [
+     -117.0,
+     224.0,
+     5.650000095367432
+    ]
+   ]
+  },
+  {
+   "file": "lz_047.npz",
+   "name": "公园绿地 · 步道与休息平台",
+   "group": "06  大源中央公园  |  湖岸与栈桥",
+   "osm": [],
+   "notes": "Boundary OSM 314049404. Trees, landscape, minor routes and main clearings approximated from public aerial views.",
+   "materials": [
+    "grass",
+    "travertine",
+    "paving",
+    "stone",
+    "garden",
+    "rail",
+    "halo",
+    "frame",
+    "bronze",
+    "chestnut",
+    "walk",
+    "running",
+    "sandpath",
+    "gravel",
+    "meadow",
+    "groundcover",
+    "green",
+    "ochre",
+    "fern",
+    "juniper",
+    "moss",
+    "shrub",
+    "granite",
+    "alabaster",
+    "whitehot",
+    "brass"
+   ],
+   "tri": 41545,
+   "verts": 30351,
+   "bounds": [
+    [
+     -273.0,
+     -237.6300048828125,
+     -0.7192000150680542
+    ],
+    [
+     342.25,
+     228.08529663085938,
+     4.369999885559082
+    ]
+   ]
+  },
+  {
+   "file": "lz_048.npz",
+   "name": "西园 · 绿篱迷宫、活动场和林荫道",
+   "group": "06  大源中央公园  |  湖岸与栈桥",
+   "osm": [],
+   "notes": "West hedge pattern and sports paving inspired by the view from above Ruyi Bridge. Locations indicative.",
+   "materials": [
+    "sandpath",
+    "shrub",
+    "meadow",
+    "green",
+    "moss",
+    "running",
+    "turquoise",
+    "clearblue",
+    "china",
+    "bamboo",
+    "vermilion",
+    "pale",
+    "ochreflower",
+    "saffron",
+    "stoneblue",
+    "promenade",
+    "wheat",
+    "paving",
+    "clad",
+    "roofgrit",
+    "retail",
+    "brick",
+    "chestnut",
+    "terracotta",
+    "ivory",
+    "sill",
+    "cool",
+    "frame",
+    "alum",
+    "smoke",
+    "metal",
+    "shadowed",
+    "rail",
+    "bronze",
+    "groundcover"
+   ],
+   "tri": 6527,
+   "verts": 4225,
+   "bounds": [
+    [
+     -202.77639770507812,
+     -207.0,
+     0.23000000417232513
+    ],
+    [
+     66.30130004882812,
+     173.2917938232422,
+     15.399999618530273
+    ]
+   ]
+  },
+  {
+   "file": "lz_049.npz",
+   "name": "妇儿中心 · 15 层弧面塔楼与花瓣形采光顶",
+   "group": "09  天府三街  |  四川省妇女儿童中心",
+   "osm": [],
+   "notes": "Estimated vertical section, round glazing, 15 floors over a three-storey podium. Roof geometry inferred from Scpo 608378.",
+   "materials": [
+    "refglass",
+    "china",
+    "blades",
+    "alabaster",
+    "alum",
+    "sill",
+    "whitehot",
+    "pale",
+    "skylight",
+    "ltgold",
+    "fins",
+    "cool",
+    "frame",
+    "smoke",
+    "metal"
+   ],
+   "tri": 55368,
+   "verts": 37640,
+   "bounds": [
+    [
+     35.50709915161133,
+     -350.1914978027344,
+     14.34000015258789
+    ],
+    [
+     83.39289855957031,
+     -304.5085144042969,
+     79.6500015258789
+    ]
+   ]
+  },
+  {
+   "file": "lz_050.npz",
+   "name": "妇儿中心 · 蝶翼裙楼与四座屋顶花园",
+   "group": "09  天府三街  |  四川省妇女儿童中心",
+   "osm": [
+    1350939747
+   ],
+   "notes": "Tianfu 3rd St south. Three-storey podium. Footprint perimeter and height estimated from aerial photos.",
+   "materials": [
+    "skylight",
+    "travertine",
+    "refglass",
+    "metal",
+    "alum",
+    "blades",
+    "alabaster",
+    "china",
+    "ltgold",
+    "promenade",
+    "ivory",
+    "stone",
+    "meadow",
+    "groundcover",
+    "green",
+    "clearblue",
+    "pale",
+    "shadowed",
+    "whitehot",
+    "brass"
+   ],
+   "tri": 65288,
+   "verts": 45020,
+   "bounds": [
+    [
+     10.574000358581543,
+     -365.02398681640625,
+     -0.23000000417232513
+    ],
+    [
+     108.32599639892578,
+     -289.6759948730469,
+     16.875900268554688
+    ]
+   ]
+  },
+  {
+   "file": "lz_051.npz",
+   "name": "西侧配楼 · 斜向种植屋面与落客环道",
+   "group": "09  天府三街  |  四川省妇女儿童中心",
+   "osm": [
+    1350939746
+   ],
+   "notes": "",
+   "materials": [
+    "storefront",
+    "roofgrit",
+    "china",
+    "pale",
+    "skylight",
+    "meadow",
+    "promenade",
+    "asphalt",
+    "mark",
+    "curb",
+    "groundcover",
+    "rail",
+    "halo",
+    "frame",
+    "turquoise",
+    "sandpath"
+   ],
+   "tri": 4044,
+   "verts": 2804,
+   "bounds": [
+    [
+     -113.0,
+     -427.0,
+     0.09000000357627869
+    ],
+    [
+     127.0,
+     -268.0,
+     10.4399995803833
+    ]
+   ]
+  },
+  {
+   "file": "lz_052.npz",
+   "name": "天府二街、天府三街 · 车行与人行道",
+   "group": "10  预览  |  路网与街景",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "walk",
+    "asphalt",
+    "mark",
+    "curb",
+    "groundcover",
+    "green",
+    "fern",
+    "yellow"
+   ],
+   "tri": 16305,
+   "verts": 14041,
+   "bounds": [
+    [
+     -537.1467895507812,
+     -278.9285888671875,
+     -0.0989999994635582
+    ],
+    [
+     420.0517883300781,
+     275.49951171875,
+     1.281000018119812
+    ]
+   ]
+  },
+  {
+   "file": "lz_053.npz",
+   "name": "大源 · 车流与路灯",
+   "group": "10  预览  |  路网与街景",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "rail",
+    "metal",
+    "halo"
+   ],
+   "tri": 5568,
+   "verts": 3480,
+   "bounds": [
+    [
+     -512.5264892578125,
+     -274.8009033203125,
+     0.1599999964237213
+    ],
+    [
+     390.4241943359375,
+     271.20159912109375,
+     10.324999809265137
+    ]
+   ]
+  },
+  {
+   "file": "lz_054.npz",
+   "name": "大源 · 车辆",
+   "group": "10  预览  |  路网与街景",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "paint0",
+    "darkpane",
+    "headlight",
+    "taillight",
+    "tire",
+    "sill",
+    "paint2",
+    "paint1",
+    "paint5",
+    "paint4",
+    "paint3"
+   ],
+   "tri": 55476,
+   "verts": 33768,
+   "bounds": [
+    [
+     -526.5679931640625,
+     -273.3634033203125,
+     0.18400000035762787
+    ],
+    [
+     411.2438049316406,
+     269.49639892578125,
+     1.6339999437332153
+    ]
+   ]
+  },
+  {
+   "file": "lz_055.npz",
+   "name": "雍湖湾 · 沿公园双拼与院内低层",
+   "group": "12  大源公园周边  |  建筑配景",
+   "osm": [
+    1351215621,
+    1351215622,
+    1351215623,
+    1351215624,
+    1351215625,
+    1351215626,
+    1351215627,
+    1351215628,
+    1351215629,
+    1351215630,
+    1351215634,
+    1351215635,
+    1351215636,
+    1351215637,
+    1351215638,
+    1351215639,
+    1351215640,
+    1351215641,
+    1351215642,
+    1351215643,
+    1351215644,
+    1351215645,
+    1351215646,
+    1351215647
+   ],
+   "notes": "Footprint-based contextual study only. Height class changed after comparing the east side with public aerials.",
+   "materials": [
+    "palm",
+    "roofgrit",
+    "clad",
+    "pale",
+    "tower",
+    "china",
+    "stone",
+    "sill",
+    "taupe",
+    "paving",
+    "cocoa",
+    "flat",
+    "groundcover",
+    "walk"
+   ],
+   "tri": 15044,
+   "verts": 11148,
+   "bounds": [
+    [
+     185.92999267578125,
+     -189.66000366210938,
+     0.14499999582767487
+    ],
+    [
+     450.3500061035156,
+     228.72999572753906,
+     19.540000915527344
+    ]
+   ]
+  },
+  {
+   "file": "lz_056.npz",
+   "name": "雍湖湾 · 外圈高层",
+   "group": "12  大源公园周边  |  建筑配景",
+   "osm": [
+    1351215617,
+    1351215618,
+    1351215619,
+    1351215620,
+    1351215631,
+    1351215632,
+    1351215633
+   ],
+   "notes": "Footprint-based contextual study only. Height class changed after comparing the east side with public aerials.",
+   "materials": [
+    "taupe",
+    "roofgrit",
+    "lobby",
+    "clad",
+    "palm",
+    "tower",
+    "limestone",
+    "china",
+    "ivory",
+    "gardenwall",
+    "sill",
+    "plaster",
+    "stone",
+    "flat"
+   ],
+   "tri": 18328,
+   "verts": 12572,
+   "bounds": [
+    [
+     202.6063995361328,
+     -162.5399932861328,
+     0.11999999731779099
+    ],
+    [
+     435.31500244140625,
+     209.2696075439453,
+     105.45999908447266
+    ]
+   ]
+  },
+  {
+   "file": "lz_057.npz",
+   "name": "天府二街北 · 凤凰城沿街住宅",
+   "group": "12  大源公园周边  |  建筑配景",
+   "osm": [
+    1351215597,
+    1351215598,
+    1351215602,
+    1351215603,
+    1351215611
+   ],
+   "notes": "Approximate massing, based on OSM and aerial context.",
+   "materials": [
+    "taupe",
+    "roofgrit",
+    "lobby",
+    "clad",
+    "stone",
+    "tower",
+    "limestone",
+    "china",
+    "ivory",
+    "gardenwall",
+    "sill",
+    "plaster",
+    "flat",
+    "palm",
+    "meadow",
+    "sandpath",
+    "canal"
+   ],
+   "tri": 16132,
+   "verts": 11746,
+   "bounds": [
+    [
+     -276.0,
+     265.0,
+     0.09099999815225601
+    ],
+    [
+     435.0,
+     459.0,
+     103.27999877929688
+    ]
+   ]
+  },
+  {
+   "file": "lz_058.npz",
+   "name": "如意桥以北 · 红砖庭院与球场",
+   "group": "12  大源公园周边  |  建筑配景",
+   "osm": [
+    1351215605,
+    1351215606,
+    1351215607,
+    1351215608
+   ],
+   "notes": "North approach from aerial footage BV16YWL6uEZE, 00:27. Roof sports courts and angular courtyard are approximated.",
+   "materials": [
+    "terracotta",
+    "pale",
+    "stone",
+    "lobby",
+    "brick",
+    "travertine",
+    "running",
+    "stoneblue",
+    "mark",
+    "frame",
+    "metal",
+    "paint3",
+    "darkpane",
+    "headlight",
+    "taillight",
+    "tire",
+    "sill",
+    "paint0",
+    "paint1",
+    "paint4",
+    "paint2",
+    "asphalt",
+    "promenade"
+   ],
+   "tri": 14660,
+   "verts": 9564,
+   "bounds": [
+    [
+     -46.553001403808594,
+     268.80999755859375,
+     0.18000000715255737
+    ],
+    [
+     84.0,
+     416.8843994140625,
+     10.010000228881836
+    ]
+   ]
+  },
+  {
+   "file": "lz_059.npz",
+   "name": "天府三街北侧 · 林荫步道",
+   "group": "12  大源公园周边  |  建筑配景",
+   "osm": [],
+   "notes": "",
+   "materials": [
+    "meadow"
+   ],
+   "tri": 4,
+   "verts": 8,
+   "bounds": [
+    [
+     -266.0,
+     -396.0,
+     0.11699999868869781
+    ],
+    [
+     326.0,
+     -269.0,
+     0.11699999868869781
+    ]
+   ]
+  },
+  {
+   "file": "lz_060.npz",
+   "name": "剑南大道 · 商场南侧玻璃塔楼与商业连廊",
+   "group": "12  大源公园周边  |  建筑配景",
+   "osm": [
+    1350838216,
+    778946003
+   ],
+   "notes": "Context massing and arcade south of the main mall. Vertical and setback dimensions approximate.",
+   "materials": [
+    "promenade",
+    "lobby",
+    "cool",
+    "pale",
+    "roofgrit",
+    "ltgold",
+    "alum",
+    "panel",
+    "inox",
+    "greyglass",
+    "refglass",
+    "skylight",
+    "lineblue",
+    "stoneblue",
+    "metal",
+    "halo",
+    "sill",
+    "roof",
+    "frame",
+    "smoke",
+    "curtain",
+    "travertine",
+    "ivory",
+    "plaster",
+    "retail",
+    "paving",
+    "balcony",
+    "limestone",
+    "rail",
+    "stone",
+    "bronze",
+    "chestnut",
+    "red",
+    "cream",
+    "sunshade"
+   ],
+   "tri": 17902,
+   "verts": 11342,
+   "bounds": [
+    [
+     -422.0,
+     -229.0,
+     0.12999999523162842
+    ],
+    [
+     -322.0,
+     -25.0,
+     112.0
+    ]
+   ]
+  }
+ ]
+}
